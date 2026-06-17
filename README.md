@@ -16,7 +16,7 @@ A Python web scraping project that pulls the Billboard Hot 100 chart from any da
 
 ```bash
 pip install requests beautifulsoup4 ytmusicapi
-python main.py
+python Billboard_hot_100.py
 ```
 
 ## Setup
@@ -45,7 +45,7 @@ Which year do you want to travel to? Type the date in this format YYYY-MM-DD: 19
 ```
 billboard-playlist/
 │
-├── main.py        # All scraping and playlist logic in a single script
+├── Billboard_hot_100.py        # All scraping and playlist logic in a single script
 └── oauth.json     # Auto-generated YouTube Music authentication file
 ```
 
